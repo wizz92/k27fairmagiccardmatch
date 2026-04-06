@@ -1,0 +1,285 @@
+/* Fair Magic Card Match — tokens aligned with src/constants/uiTheme.ts (NEON) */
+:root {
+  --bg: #060818;
+  --bg-elevated: #0a0f24;
+  --surface: rgba(30, 27, 75, 0.42);
+  --cyan: #22d3ee;
+  --fuchsia: #e879f9;
+  --violet: #a78bfa;
+  --mint: #2dd4bf;
+  --rose: #fb7185;
+  --amber: #fbbf24;
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --border-glow: rgba(34, 211, 238, 0.45);
+  --border-magenta: rgba(232, 121, 249, 0.5);
+  --border-violet: rgba(167, 139, 250, 0.55);
+  --heading-accent: #10b981;
+  --body: #cbd5e1;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Exo 2', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  background-image:
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(167, 139, 250, 0.18), transparent),
+    radial-gradient(ellipse 80% 50% at 100% 50%, rgba(232, 121, 249, 0.08), transparent),
+    radial-gradient(ellipse 60% 40% at 0% 80%, rgba(34, 211, 238, 0.1), transparent);
+}
+
+a {
+  color: var(--cyan);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--mint);
+  text-decoration: underline;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: rgba(6, 8, 24, 0.92);
+  border-bottom: 1px solid var(--border-glow);
+  backdrop-filter: blur(10px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text);
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.brand img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.35);
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.95rem;
+}
+
+.nav a {
+  color: var(--text-muted);
+}
+
+.nav a:hover {
+  color: var(--cyan);
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem 0 3rem;
+}
+
+.hero-icon {
+  width: 120px;
+  height: 120px;
+  border-radius: 28px;
+  margin: 0 auto 1.5rem;
+  display: block;
+  box-shadow:
+    0 0 40px rgba(34, 211, 238, 0.4),
+    0 0 60px rgba(232, 121, 249, 0.2);
+}
+
+h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  margin: 0 0 0.75rem;
+  background: linear-gradient(135deg, var(--cyan), var(--fuchsia));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.lead {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.25rem;
+  color: var(--heading-accent);
+  margin: 0 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-magenta);
+}
+
+.card-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border-violet);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 0 24px rgba(34, 211, 238, 0.08);
+}
+
+.card h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  color: var(--violet);
+  margin: 0 0 0.5rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--body);
+  font-size: 0.95rem;
+}
+
+.prose p {
+  color: var(--body);
+  margin: 0 0 1rem;
+}
+
+.footer-blocks {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-glow);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.footer-block {
+  background: var(--bg-elevated);
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+}
+
+.footer-block h2 {
+  font-size: 1rem;
+  border: none;
+  margin-bottom: 0.5rem;
+  color: var(--cyan);
+}
+
+.footer-block p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.badge-ios {
+  background: rgba(34, 211, 238, 0.15);
+  color: var(--cyan);
+  border: 1px solid var(--border-glow);
+}
+
+.badge-android {
+  background: rgba(45, 212, 191, 0.15);
+  color: var(--mint);
+  border: 1px solid rgba(45, 212, 191, 0.4);
+}
+
+.copyright {
+  text-align: center;
+  color: var(--text-dim);
+  font-size: 0.875rem;
+  padding: 1.5rem 0 0;
+}
+
+/* Legal pages */
+.page-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.75rem;
+  margin: 0 0 0.5rem;
+}
+
+.meta {
+  color: var(--text-dim);
+  font-size: 0.875rem;
+  margin-bottom: 2rem;
+}
+
+.legal-section {
+  margin-bottom: 1.5rem;
+}
+
+.legal-section h2 {
+  font-size: 1rem;
+  border: none;
+  color: var(--heading-accent);
+  margin-bottom: 0.5rem;
+}
+
+.legal-section p {
+  color: var(--body);
+  margin: 0;
+  line-height: 1.65;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
